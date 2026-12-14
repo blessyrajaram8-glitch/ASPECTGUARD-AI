@@ -1,0 +1,6 @@
+{
+  "name": "AspectGuard AI — Product Review & Fake Review Analyzer",
+  "description": "AI-powered product review analysis using Aspect-Based Sentiment Analysis (ABSA) and machine learning fake review detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

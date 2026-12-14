@@ -1,0 +1,37 @@
+Product_ID,Product_Name,Category,Review_Text,Rating,Review_Date,Reviewer_ID
+PROD-101,NovaPhone X1 Pro,Smartphones,"The camera is excellent in low light and portraits look sharp, but the battery drains quickly during 5G video calls.",4,2026-10-02,REV-8821
+PROD-101,NovaPhone X1 Pro,Smartphones,"Bright 120Hz OLED display is vivid outdoors, and performance stays cool while multitasking. Price feels slightly steep though.",4,2026-10-04,REV-4102
+PROD-101,NovaPhone X1 Pro,Smartphones,"Build quality is solid aluminum, delivery arrived two days late without tracking updates, and customer service took 48 hours to reply.",3,2026-10-06,REV-5519
+PROD-101,NovaPhone X1 Pro,Smartphones,"BEST PHONE EVER BUY NOW 100% AMAZING MUST BUY BEST CAMERA BEST BATTERY BEST EVERYTHING!!!",5,2026-10-07,REV-9901
+PROD-101,NovaPhone X1 Pro,Smartphones,"BEST PHONE EVER BUY NOW 100% AMAZING MUST BUY BEST CAMERA BEST BATTERY BEST EVERYTHING!!!",5,2026-10-07,REV-9902
+PROD-101,NovaPhone X1 Pro,Smartphones,"Terrible battery life and the display flickers at low brightness. Overpriced for what you get and customer service refused a replacement.",1,2026-10-09,REV-2214
+PROD-101,NovaPhone X1 Pro,Smartphones,"The camera sensor captures great dynamic range, however night video is grainy. Battery easily lasts a full workday with moderate use.",4,2026-10-11,REV-7743
+PROD-101,NovaPhone X1 Pro,Smartphones,"Fast delivery in secure packaging. The display sharpness and smooth performance make everyday reading effortless.",5,2026-10-13,REV-3190
+PROD-101,NovaPhone X1 Pro,Smartphones,"Horrible device, screen cracked out of the box and battery won't charge past 40 percent. Complete waste of money.",5,2026-10-14,REV-9905
+PROD-101,NovaPhone X1 Pro,Smartphones,"Decent midrange camera and acceptable battery, nothing extraordinary about performance or product quality for the price.",3,2026-10-16,REV-6044
+PROD-101,NovaPhone X1 Pro,Smartphones,"Super fast performance and crisp OLED display. Camera autofocus hunts occasionally in dim rooms, otherwise solid build quality.",4,2026-10-18,REV-1189
+PROD-101,NovaPhone X1 Pro,Smartphones,"Amazing awesome best product five stars highly recommend to everyone buy today!",5,2026-10-19,REV-9901
+PROD-102,AeroBook Ultra 14,Laptops,"Display color accuracy is superb for photo editing and performance handles 4K timelines smoothly, though battery drops fast under heavy load.",4,2026-10-03,REV-3012
+PROD-102,AeroBook Ultra 14,Laptops,"Lightweight aluminum product quality feels premium. Keyboard travel is comfortable and battery easily gives 11 hours of office work.",5,2026-10-05,REV-4490
+PROD-102,AeroBook Ultra 14,Laptops,"Overheats badly and fan noise ruins meetings. Customer service was unhelpful when I requested a thermal inspection.",1,2026-10-08,REV-7120
+PROD-102,AeroBook Ultra 14,Laptops,"Good value for the price. Delivery was prompt and the matte display reduces glare well, though speakers lack bass.",4,2026-10-10,REV-5831
+PROD-102,AeroBook Ultra 14,Laptops,"Webcam camera is blurry at 720p and performance lags with multiple browser tabs open. Disappointing quality.",2,2026-10-12,REV-2940
+PROD-102,AeroBook Ultra 14,Laptops,"Incredible laptop! Best purchase ever! Works 1000% perfect buy now no regrets!",5,2026-10-14,REV-9901
+PROD-102,AeroBook Ultra 14,Laptops,"Arrived on time with neat packaging. Standard display brightness and average battery life; gets the job done for college coding.",3,2026-10-15,REV-8234
+PROD-102,AeroBook Ultra 14,Laptops,"The hinge quality feels sturdy and performance is snappy, but the price jumped right after launch and battery charger is bulky.",3,2026-10-17,REV-6612
+PROD-102,AeroBook Ultra 14,Laptops,"Screen arrived dead and laptop refuses to boot. Worst customer service experience ever.",5,2026-10-19,REV-9908
+PROD-102,AeroBook Ultra 14,Laptops,"Fast SSD performance and razor-sharp display. Battery charges to 80 percent in 35 minutes, great build quality overall.",5,2026-10-21,REV-1455
+PROD-103,Volecity ANC Studio,Audio,"Active noise cancellation is impressive and battery lasts 38 hours on a single charge, though earpads warm up after two hours.",4,2026-10-04,REV-5102
+PROD-103,Volecity ANC Studio,Audio,"Rich balanced sound quality and sturdy metal headband. Price is fair compared to flagship rivals and delivery took only one day.",5,2026-10-06,REV-3890
+PROD-103,Volecity ANC Studio,Audio,"Bluetooth performance drops whenever I walk near a microwave and microphone quality on calls is muffled.",2,2026-10-09,REV-6721
+PROD-103,Volecity ANC Studio,Audio,"Great headphones!! Five stars!! Best audio best battery best price buy immediately!!",5,2026-10-11,REV-9902
+PROD-103,Volecity ANC Studio,Audio,"Great headphones!! Five stars!! Best audio best battery best price buy immediately!!",5,2026-10-11,REV-9903
+PROD-103,Volecity ANC Studio,Audio,"Comfortable fit and solid product quality, however customer service never replied to my warranty registration email.",3,2026-10-13,REV-4210
+PROD-103,Volecity ANC Studio,Audio,"The battery died permanently after three weeks and left earcup crackles. Overpriced plastic feel and slow delivery.",1,2026-10-15,REV-7392
+PROD-103,Volecity ANC Studio,Audio,"Neutral sound profile works well for podcasts. Delivery was average and build quality is fine for the price.",3,2026-10-17,REV-2081
+PROD-104,Lumina Watch S4,Wearables,"Bright AMOLED display is legible in sunlight and battery easily lasts 5 days. Heart-rate sensor accuracy is reliable during runs.",5,2026-10-05,REV-1940
+PROD-104,Lumina Watch S4,Wearables,"Strap quality feels cheap and GPS performance loses signal under dense trees, although the price is quite affordable.",3,2026-10-08,REV-8540
+PROD-104,Lumina Watch S4,Wearables,"Battery drains within 12 hours after the latest update and customer service kept closing my support ticket.",1,2026-10-12,REV-3771
+PROD-104,Lumina Watch S4,Wearables,"Delivery was super fast and display animations are fluid. Sleep tracking works consistently and build quality is sleek.",4,2026-10-15,REV-6309
+PROD-104,Lumina Watch S4,Wearables,"Watch stopped turning on after one shower despite waterproof rating. Terrible quality control.",5,2026-10-18,REV-9910
+PROD-104,Lumina Watch S4,Wearables,"Amazing watch buy now 100% genuine seller best battery best display best price ever!",5,2026-10-20,REV-9901
